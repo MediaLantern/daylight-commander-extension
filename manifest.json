@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Daylight Commander for Google Photos",
+  "version": "0.9.1",
+  "description": "Support bridge for Daylight Commander to access Google Photos.",
+  "homepage_url": "https://www.medialantern.com/desktop-apps/daylight-commander/",
+  "permissions": [
+    "downloads",
+    "storage",
+    "scripting",
+    "alarms",
+    "tabs",
+    "contentSettings"
+  ],
+  "host_permissions": [
+    "https://photos.google.com/*",
+    "http://127.0.0.1/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://photos.google.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Daylight Commander"
+  }
+}
