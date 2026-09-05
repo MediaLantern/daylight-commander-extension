@@ -1,0 +1,96 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      body {
+        width: 300px;
+        margin: 0;
+        padding: 12px;
+        font: 13px system-ui;
+        background: #1b1b1f;
+        color: #cfcfd6;
+      }
+      h1 {
+        font-size: 13px;
+        margin: 0 0 8px;
+        color: #ddd;
+      }
+      label {
+        display: block;
+        font-size: 11px;
+        color: #9a9aa5;
+        margin-top: 8px;
+      }
+      input {
+        width: 100%;
+        box-sizing: border-box;
+        background: #141417;
+        border: 1px solid #555;
+        border-radius: 4px;
+        color: #ddd;
+        padding: 5px 7px;
+        font: 12px ui-monospace, monospace;
+      }
+      button {
+        background: #35353d;
+        color: #ddd;
+        border: 1px solid #555;
+        border-radius: 4px;
+        padding: 5px 10px;
+        font: 12px system-ui;
+        cursor: pointer;
+        margin: 8px 4px 0 0;
+      }
+      button.primary {
+        background: #2c4a78;
+        border-color: #4a7edb;
+      }
+      .status {
+        margin-top: 10px;
+        padding: 7px;
+        background: #141417;
+        border: 1px solid #333;
+        border-radius: 4px;
+        font-size: 11px;
+        color: #e8c268;
+        min-height: 16px;
+        word-break: break-word;
+      }
+      .step {
+        font-size: 11px;
+        color: #63636e;
+        margin-top: 10px;
+        line-height: 1.5;
+      }
+      hr {
+        border: none;
+        border-top: 1px solid #333;
+        margin: 12px 0 0;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Daylight Commander</h1>
+
+    <label>App port: <input id="port" type="number" value="8787" placeholder="Paste from app..." /></label>
+    <label>Pairing token: <input id="token" type="text" placeholder="Paste from app..." /></label>
+    <button class="primary" id="pair">Pair</button>
+
+    <hr />
+    <div class="step">
+      1. Click Go-to then Scan below.
+      2. In Daylight Commander, navigate to photos:// (or click the button in the setup panel)
+      3. Move or copy files from Photos to a local destination with F5/F6
+      4. This extension should automatically detect those actions. If it doesn't, click Work the Queue Now below.
+    </div>
+    <button id="large">1. Go to large items</button>
+    <button id="scan">2. Scan library</button>
+    <button id="archive">3. Work the queue now</button>
+    <button id="stop">4. Stop</button>
+    <button id="delete">5. Delete approved</button>
+
+    <div class="status" id="status"></div>
+    <script src="popup.js"></script>
+  </body>
+</html>
