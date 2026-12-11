@@ -28,7 +28,7 @@ To update, download the new zip, load the new folder the same way, and remove th
 
 ## Privacy
 
-The extension is just a bridge between your browser on photos.google.com and Daylight Commander on your workstation. Nothing flows through any other servers (ours or otherwise), and there are no analytics or other data that come out of this process.
+The extension is just a bridge between your browser on photos.google.com and Daylight Commander on your workstation. Nothing flows through any other servers (ours or otherwise), and the extension has no analytics of its own. If you've turned on anonymous usage data in Daylight Commander, the app reports that a step of the rescue happened, such as a scan finishing, and never anything about your account or your photos. The app's [privacy page](https://www.medialantern.com/desktop-apps/daylight-commander/privacy/) lists what it reports.
 
 For the curious, the manifest contains a list of permissions. Here's how each is used:
 
